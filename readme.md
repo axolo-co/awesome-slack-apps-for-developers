@@ -67,6 +67,7 @@ This category is dedicated to apps that allow you to manage tasks within Slack.
 
 - [Standup.ly](https://standuply.com/) - Is more than just a simple standup bot it also allows to have other agile processes with 360 feedback, retrospective meeting, and more.
 - [Daily bot](https://www.dailybot.com/) - Is pretty similar to Standup.ly and seems to have analytics in your team motivation and blockers.
+- [Vereda AI](https://www.vereda.ai) - AI-powered async standup bot that goes beyond collection — detects blockers, sentiment shifts, and stalled goals, then follows up with engineers via Slack DM. Free for unlimited team members.
 
 ## Calendar Slack apps
 
