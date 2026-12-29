@@ -114,6 +114,7 @@ It's easy to ask a poll as a question and get an emoji response but if you want 
 
 - [Simple Poll](https://slack.com/apps/A0HFW7MR6-simple-poll?tab=more_info) - Create polls in seconds with Simple Poll.
 - [Typeform](https://www.typeform.com/) - With Slack app, receive all your respondents' answers in Slack as soon as they're sent!
+- [TinyPoll](https://slack.com/marketplace/A094GELN0PQ-tinypoll) - Create single or multiple choice polls with a slash command, with anonymous voting, recurring polls and live results.
 
 ## Data visualizer
 
